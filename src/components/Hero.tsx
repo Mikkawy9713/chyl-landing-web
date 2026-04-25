@@ -261,7 +261,7 @@ export default function Hero() {
       {/* Content */}
       <motion.div
         style={{ y: textY, opacity }}
-        className="relative z-10 max-w-6xl mx-auto px-6 text-center"
+        className="relative z-10 max-w-6xl mx-auto px-6 text-center pt-28"
       >
         {/* Badge */}
         <motion.div
@@ -358,11 +358,11 @@ export default function Hero() {
       {/* Bottom fade */}
       <div className="absolute bottom-0 inset-x-0 h-32 bg-linear-to-t from-[#080a0f] to-transparent z-10" />
 
-      {/* Scroll indicator */}
+      {/* Scroll indicator — hidden on mobile */}
       <motion.div
         animate={{ y: [0, 8, 0] }}
         transition={{ duration: 2, repeat: Infinity, ease: "easeInOut" }}
-        className="absolute bottom-10 left-1/2 -translate-x-1/2 z-20 flex flex-col items-center gap-2"
+        className="absolute bottom-10 left-1/2 -translate-x-1/2 z-20 hidden sm:flex flex-col items-center gap-2"
       >
         <span className="text-zinc-600 text-xs tracking-widest uppercase">
           Scroll
